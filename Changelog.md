@@ -7,3 +7,10 @@ Fixed bug in MuonIdMod (PassType function)
 * Mods/python
 
 Added default python configurations for some of the modules in Mods
+
+## July 7, 2015
+* Mods/MetCorrectionMod
+* Mods/JetIdMod
+* Mods/JetCorrectionMod
+
+Big disruptive changes in the implementation and interface
