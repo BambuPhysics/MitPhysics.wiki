@@ -1,9 +1,15 @@
+## July 16, 2015 - 2
+* Mods/GeneratorMod
+
+Guillelmo cleaned up some obsolete histograms. Status 2 and 3 are no longer used; instead using kIsDecayedLeptonHadron (status 2) and kIsHardProcess (status 3) as documented in
+http://cmslxr.fnal.gov/lxr/source/DataFormats/HepMCCandidate/interface/GenStatusFlags.h?v=CMSSW_7_4_6
+Currently mithep::MCParticle does not have the corresponding enum defined. Therefore bare numbers (1 and 7) are used, which obviously diminishes code readability.. 
+
 ## July 16, 2015
 * Mods/SeparatePileUpMod
 * Mods/IdMod <- {Electron,Muon,PFTau,Jet,Photon}IdMod
 
-PUMod: Getter for configuration parameters
-
+PUMod: Getter for configuration parameters <br>
 IdMod: OutputName now an independent member variable
 
 ## July 15, 2015
