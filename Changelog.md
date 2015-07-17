@@ -1,3 +1,8 @@
+## July 17, 2015
+* Mods/JetIdMod (python)
+
+The switch UseClassicBetaForMVA was set to True, which is a setting for Bambu files produced from MiniAOD. Reverted it to False.
+
 ## July 16, 2015 - 2
 * Mods/GeneratorMod
 
