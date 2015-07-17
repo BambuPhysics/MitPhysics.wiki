@@ -1,7 +1,9 @@
 ## July 17, 2015
 * Mods/JetIdMod (python)
+* Mods/PFTauIdMod
 
-The switch UseClassicBetaForMVA was set to True, which is a setting for Bambu files produced from MiniAOD. Reverted it to False.
+JetIdMod: The switch UseClassicBetaForMVA was set to True, which is a setting for Bambu files produced from MiniAOD. Reverted it to False. <br>
+PFTauIdMod: Previously could only cut at 0.5 for all discriminators. Added a possibility to choose arbitrary cuts, so that e.g. raw isolation can be used.
 
 ## July 16, 2015 - 2
 * Mods/GeneratorMod
