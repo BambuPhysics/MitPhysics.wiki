@@ -1,3 +1,15 @@
+## July 25, 2015
+* python config for IdMods
+* new module EventCategoryMod
+* jet energy correction for real data
+
+Python configurations: Using the new feature in MitAna master (will be Mit_042 soon) to set data/MC flags automatically from the central analysis object. <br>
+Jet energy correction: Was not compatible with L2L3Residual. Now fixed but the protection against setting up corrections in wrong order is lost. <br>
+EventCategoryMod: Use to filter out events based on an NFArrBool. Assuming post-skim usage.
+
+## July 24, 2015
+* new module PuppiMod
+
 ## July 17, 2015
 * Mods/JetIdMod (python)
 * Mods/PFTauIdMod
