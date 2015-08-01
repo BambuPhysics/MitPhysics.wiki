@@ -1,7 +1,7 @@
 ## July 30, 2015
-* GoodPVMod: Removed MC vertex plots and therefore the IsMC flag. Data and MC configurations are now identical.
-* MetCorrectionMod: Publishing an Array of specific Met types, instead of ObjArray<Met>. Met type must be set by hand in the job configuration with SetOutputType(EObjType) switch (default kPFMet). The other options can be found in MitAna/DataTree/interface/ObjTypes.h, but it was realized later that there is no dictionary for this enum, which means python configuration cannot recognize e.g. mithep.kCaloMet. A numerical value must be given instead. This will be fixed soon.
-* IdMods: Added a switch for maximum number of output. Skips event if there are more selected objects than fMaxOutput (default ~3 billion).
+* **GoodPVMod**: Removed MC vertex plots and therefore the IsMC flag. Data and MC configurations are now identical.
+* **MetCorrectionMod**: Publishing an Array of specific Met types, instead of ObjArray<Met>. Met type must be set by hand in the job configuration with SetOutputType(EObjType) switch (default kPFMet). The other options can be found in MitAna/DataTree/interface/ObjTypes.h, but it was realized later that there is no dictionary for this enum, which means python configuration cannot recognize e.g. mithep.kCaloMet. A numerical value must be given instead. This will be fixed soon.
+* **IdMods**: Added a switch for maximum number of output. Skips event if there are more selected objects than fMaxOutput (default ~3 billion).
 
 ## July 25, 2015
 * python config for IdMods
