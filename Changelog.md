@@ -1,5 +1,6 @@
 ## August 13, 2015
 * **BadEventsFilterMod**: A MET filter module. By importing MitPhysics.SelMods.BadEventsFilterMod and having badEventsFilterMod in the sequence, events with specific MET filter bits (by default CSC beam halo, EE bad SC, and HBHE noise) are filtered out.
+The unfortunate naming is due to the fact that MetFilterMod already exists, as a module that "filters MET collection" - but who would do that (hint: MET collection always contains exactly one element..)
 
 ## August 5, 2015
 * **PhotonIdMod**: Fixed a bug in the python configuration file. Isolation type was wrong.
