@@ -1,3 +1,6 @@
+## August 20, 2015
+* **JetIDMVA**: Fixed a bad bug in finding pt/eta bins for the jets to determine the MVA cut values.
+
 ## August 18, 2015
 * **MuonIdMod**: A bugfix on the isolation + cut value changes by Guillelmo. Are we still in synch with the POG definitions?
 
