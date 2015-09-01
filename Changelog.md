@@ -1,3 +1,8 @@
+## September 1, 2015
+* **ElectronIdMod**: Replaced Phys14 IDs with Summer15. Default is set to no ID, no iso.
+* **PhotonIdMod**: Replaced Phys14 IDs with Summer15. Default is set to loose.
+* **MuonIdMod**: Added new ID "soft".
+
 ## August 20, 2015
 * **JetIDMVA**: Fixed a bad bug in finding pt/eta bins for the jets to determine the MVA cut values.
 
