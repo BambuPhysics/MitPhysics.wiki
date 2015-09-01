@@ -2,6 +2,8 @@
 * **ElectronIdMod**: Replaced Phys14 IDs with Summer15. Default is set to no ID, no iso.
 * **PhotonIdMod**: Replaced Phys14 IDs with Summer15. Default is set to loose.
 * **MuonIdMod**: Added new ID "soft".
+* **FatJetExtenderMod**: Improved debugging and timing tools. Expensive calculations are set off by default.
+* **PuppiJetMod**: New. Converts PFCandidates (i.e. from PuppiMod) into a collection of PFJets or FatJets. User can request dR-matching to an existing collection of jets in order to recover b-tagging
 
 ## August 20, 2015
 * **JetIDMVA**: Fixed a bad bug in finding pt/eta bins for the jets to determine the MVA cut values.
