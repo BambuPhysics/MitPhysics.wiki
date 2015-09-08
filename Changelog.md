@@ -1,3 +1,6 @@
+## September 9, 2015
+* **JetIdMod**: More switches and dials.
+
 ## September 1, 2015
 * **ElectronIdMod**: Replaced Phys14 IDs with Summer15. Default is set to no ID, no iso.
 * **PhotonIdMod**: Replaced Phys14 IDs with Summer15. Default is set to loose.
