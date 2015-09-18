@@ -1,3 +1,7 @@
+## September 18, 2015
+* **PhotonIdMod**: A serious bug in electron vetos. No electron veto would have been applied. Now fixed.
+* **JetCleaningMod**: Mostly internal changes; removed ApplyPhotonCleaning and ApplyTauCleaning because this behavior can be controlled by setting / not setting the photon and tau collection names.
+
 ## September 9, 2015
 * **JetIdMod**: More switches and dials.
 
