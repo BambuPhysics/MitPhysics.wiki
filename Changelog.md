@@ -1,3 +1,7 @@
+## September 30, 2015
+* **PhotonIdMod**: Added kNoId as an option to IdType.
+* **MuonIdMod**: kLoose, kMedium, and kTight are (supposedly) fully aligned with POG definitions. To apply impact parameter cuts that make more sense, kLooseIP and kTightIP flags are added. They are identical to kLoose and kTight, except for the IP cut d0<2mm + dz<5mm and d0<0.2mm + dz<1mm, respectively.
+
 ## September 27, 2015
 * **PhotonIdMod**: Was using a wrong H/E definition. Fixed.
 * **ElectronIdMod**: Fixed a bug that was killing all 50ns ids. Added Guillelmo's fakeable object definition. Added 50ns isolation cuts as defined by EGM.
