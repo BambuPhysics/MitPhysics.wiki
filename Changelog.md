@@ -1,3 +1,6 @@
+## October 5, 2015
+* **MuonIdMod**: Name changed for one iso flag. Delta-beta corrected PF iso for muons is now either Tight, Loose, or Fake in the order of diminishing tightness.
+
 ## October 1, 2015
 * **ElectronIdMod**: Turned off ChargeFilter for the default configuration. ChargeFilter requires that the track charge and supercluster-pixel charge match.
 
