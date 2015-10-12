@@ -1,3 +1,6 @@
+## October 12, 2015
+* **MetCorrectionMod**: Making minimum jet pt threshold for type-1 correction configurable.
+
 ## October 5, 2015
 * **MuonIdMod**: Name changed for one iso flag. Delta-beta corrected PF iso for muons is now either Tight, Loose, or Fake in the order of diminishing tightness.
 
