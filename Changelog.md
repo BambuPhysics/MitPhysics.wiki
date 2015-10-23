@@ -1,3 +1,9 @@
+## October 23, 2015
+* **JetIdMod**: Updating JetIDMVA and JetIdMod to new implementation in CMSSW (eta-dependent MVA training)
+* New module **MetMod** to create MET from a given collection
+* **MonoXSkimMod**: Added an option to perform very simple MET cut
+* **ElectronIdMod**: Fake definition updates
+
 ## October 12, 2015
 * **MetCorrectionMod**: Making minimum jet pt threshold for type-1 correction configurable.
 
