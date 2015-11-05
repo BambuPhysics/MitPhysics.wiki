@@ -1,3 +1,6 @@
+## November 5, 2015
+* **PhotonIdMod**: Added high-pT photon id a la https://indico.cern.ch/event/455258/contribution/1/attachments/1173429/1695369/151020_Egamma_PhotonID.pdf
+
 ## October 23, 2015
 * **JetIdMod**: Updating JetIDMVA and JetIdMod to new implementation in CMSSW (eta-dependent MVA training)
 * New module **MetMod** to create MET from a given collection
