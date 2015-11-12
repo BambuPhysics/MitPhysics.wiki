@@ -1,5 +1,6 @@
 ## November 12, 2015
 * **MetCorrectionMod**: Muons were not removed from jets in type 1 correction due to broken PF-muon linkage. Working around by matching geometrically.
+* **PuppiMod**: ROOT::Math::chisquared_quantile was hanging when passed 0/0. Now checking the denominator before calling the function.
 
 ## November 5, 2015
 * **PhotonIdMod**: Added high-pT photon id a la https://indico.cern.ch/event/455258/contribution/1/attachments/1173429/1695369/151020_Egamma_PhotonID.pdf
