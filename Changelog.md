@@ -1,5 +1,6 @@
 ## November 18, 2015
 * **HKFactorProducer**: This is a module not actively used now, but the fortran code that was linked to it was causing scram to generate a massive warning message at compilation time. Moved the fortran source and its compiled library to cvmfs.
+Since the externals setup is done in MitAna, you need to merge MitAna [yiiyama/physicsmods-new-features](https://github.com/yiiyama/MitAna/tree/physicsmods-new-features) or later and run MitAna/bin/setupExternal.sh before compiling.
 
 ## November 12, 2015
 * **MetCorrectionMod**: Muons were not removed from jets in type 1 correction due to broken PF-muon linkage. Working around by matching geometrically.
