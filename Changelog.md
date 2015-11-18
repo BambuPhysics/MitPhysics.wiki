@@ -1,3 +1,6 @@
+## November 18, 2015
+* **HKFactorProducer**: This is a module not actively used now, but the fortran code that was linked to it was causing scram to generate a massive warning message at compilation time. Moved the fortran source and its compiled library to cvmfs.
+
 ## November 12, 2015
 * **MetCorrectionMod**: Muons were not removed from jets in type 1 correction due to broken PF-muon linkage. Working around by matching geometrically.
 * **PuppiMod**: ROOT::Math::chisquared_quantile was hanging when passed 0/0. Now checking the denominator before calling the function.
