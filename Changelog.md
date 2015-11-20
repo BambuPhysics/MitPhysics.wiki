@@ -1,3 +1,6 @@
+## November 20, 2015
+* **Python config**: Removed bunch of python configs because importing them was causing problems in the analysis macro. See the pull request for details.
+
 ## November 18, 2015
 * **HKFactorProducer**: This is a module not actively used now, but the fortran code that was linked to it was causing scram to generate a massive warning message at compilation time. Moved the fortran source and its compiled library to cvmfs.
 Since the externals setup is done in MitAna, you need to merge MitAna [yiiyama/physicsmods-new-features](https://github.com/yiiyama/MitAna/tree/physicsmods-new-features) or later and run MitAna/bin/setupExternal.sh before compiling.
