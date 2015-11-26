@@ -1,3 +1,6 @@
+## November 26, 2015
+* **PhotonIdMod**: Added Spring15 IDs and renamed Summer15 -> Phys14 which was what they were.
+
 ## November 20, 2015
 * **Python config**: Removed bunch of python configs because importing them was causing problems in the analysis macro. See the pull request for details.
 
