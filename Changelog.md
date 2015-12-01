@@ -1,3 +1,6 @@
+## December 1, 2015
+* **PhotonIdMod**: Effective area was always returning 0! Bug fixed.
+
 ## November 26, 2015
 * **PhotonIdMod**: Added Spring15 IDs and renamed Summer15 -> Phys14 which was what they were.
 
