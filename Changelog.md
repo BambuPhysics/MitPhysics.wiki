@@ -1,3 +1,15 @@
+## January 26 & 28, 2016
+* **BadEventsFilterMod**: Added backward compatibility for 042 files, tagging mode, and ability to use ASCII event lists.
+
+## January 25, 2016
+* **JetCorrectionMod**: Switched from FactorizedJetCorrector to an original implementation.
+
+## January 21, 2016
+* **BadEventsFilterMod**: Updating to new (Mit_043) input format.
+
+## January 11, 2016
+* **FastJetMod**: Reflecting changes in the fastjet interface. Requires >=76X to compile from this commit. Backward compatibility can be added by using preprocessor directives.
+
 ## December 1, 2015
 * **PhotonIdMod**: Effective area was always returning 0! Bug fixed.
 
