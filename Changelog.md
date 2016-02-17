@@ -1,3 +1,7 @@
+## February 17, 2016
+* **IsolationTools, PhotonTools, ElectronTools**: Sorted out the weird back-and-forth of the isolation code between the tools. IsolationTools is now limited to calculating the raw isolation sums, and PhotonTools/ElectronTools do the pT and rho corrections.
+* **BadEventFilterMod**: Now aborts if the filters are misconfigured.
+
 ## January 26 & 28, 2016
 * **BadEventsFilterMod**: Added backward compatibility for 042 files, tagging mode, and ability to use ASCII event lists.
 
