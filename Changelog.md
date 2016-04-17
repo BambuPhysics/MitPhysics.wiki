@@ -1,3 +1,7 @@
+## April 17, 2016
+* **IsolationToos** Photon worst CH iso: removed veto cone to be in synch with CMSSW
+* **MetCorrectionMod** New option to vary unclustered energy. Variation is configurable.
+
 ## February 21, 2016
 * **GeneratorMod** Added protection against the case where Higgs is (for some reason) the first particle in the list of gen particles.
 
