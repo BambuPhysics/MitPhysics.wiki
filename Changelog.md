@@ -1,3 +1,6 @@
+## April 29, 2016
+* **JetCorrectionMod** Added JER smearing. Not tested extensively. JER constants file are not appearing in CVMFS again.
+
 ## April 17, 2016
 * **IsolationToos** Photon worst CH iso: removed veto cone to be in synch with CMSSW
 * **MetCorrectionMod** New option to vary unclustered energy. Variation is configurable.
