@@ -1,3 +1,6 @@
+## May 19, 2016
+* **JetIdMod** Fixed a bad bug. Optional energy fraction cuts were using corrected jet energy as denominator.
+
 ## April 29, 2016
 * **JetCorrectionMod** Added JER smearing. Not tested extensively. JER constants file are not appearing in CVMFS again.
 
