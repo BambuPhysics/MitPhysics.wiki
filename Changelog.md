@@ -1,3 +1,7 @@
+## June 15, 2016
+* **ElectronID** Porting Dylan's MVA updates + Guillelmo's changes to cut-based ID.
+* **RecoilTools** Adapting to recent changes in Jet ID.
+
 ## May 19, 2016
 * **JetIdMod** Fixed a bad bug. Optional energy fraction cuts were using corrected jet energy as denominator.
 
