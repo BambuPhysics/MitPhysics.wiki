@@ -1,3 +1,6 @@
+## June 26, 2016
+* **JetCorrectionMod** Add PtResolution, PhiResolution, and SF files to apply JER smearing to MC jets.
+
 ## June 15, 2016
 * **ElectronID** Porting Dylan's MVA updates + Guillelmo's changes to cut-based ID.
 * **RecoilTools** Adapting to recent changes in Jet ID.
