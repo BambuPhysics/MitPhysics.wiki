@@ -1,5 +1,6 @@
 ## June 26, 2016
 * **JetCorrectionMod** Add PtResolution, PhiResolution, and SF files to apply JER smearing to MC jets.
+* **BadPFTrackFilterMod** New MET filter ported from CMSSW 8_0_X.
 
 ## June 15, 2016
 * **ElectronID** Porting Dylan's MVA updates + Guillelmo's changes to cut-based ID.
