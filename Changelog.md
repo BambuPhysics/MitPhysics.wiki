@@ -1,3 +1,6 @@
+## July 10, 2016
+* **JetCorrectionMod** Fixed JER bug.
+
 ## June 26, 2016
 * **JetCorrectionMod** Add PtResolution, PhiResolution, and SF files to apply JER smearing to MC jets.
 * **BadPFTrackFilterMod** New MET filter ported from CMSSW 8_0_X.
