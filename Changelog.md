@@ -1,3 +1,6 @@
+## October 25, 2016
+* **JetTools & JetIDMVA** Updated to new training / ID recommendations.
+
 ## July 10, 2016
 * **JetCorrectionMod** Fixed JER bug.
 
